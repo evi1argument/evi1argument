@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="208" viewBox="0 0 1200 208">
+<title>Bedolaga VPS Rating — Обзоры VPS, результаты тестов и реакции участников сообщества.</title>
+<rect x="1" y="1" width="1198" height="206" rx="12" fill="#12161e" stroke="#2c303b"/>
+<path d="M1 32V176" stroke="#ae4054" stroke-width="3"/>
+<text x="30" y="39" fill="#d88190" font-family="monospace" font-size="15" letter-spacing="2">ПРОЕКТ СООБЩЕСТВА</text>
+<text x="28" y="88" fill="#efe9e6" font-family="Arial,sans-serif" font-size="35" font-weight="700">Bedolaga VPS Rating</text>
+<text x="30" y="130" fill="#b8bdc9" font-family="Arial,sans-serif" font-size="21">Обзоры VPS, результаты тестов и реакции участников сообщества.</text>
+<text x="30" y="177" fill="#8b93a3" font-family="monospace" font-size="16">VPS  /  Community  /  Research</text>
+<g transform="translate(995 40)" fill="none" stroke="#c05b6d" stroke-width="2"><path d="M-4 119H126M8 119V77H33V119M47 119V48H72V119M86 119V14H111V119"/><path d="M7 47L48 18L83 29L118 -4" stroke="#df8a96"/><circle cx="48" cy="18" r="4" fill="#df8a96"/></g>
+<path d="M1151 36H1168V53M1167 37L1147 57" fill="none" stroke="#b9bac5" stroke-width="2"/>
+</svg>
