@@ -1,51 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
-<title>Evil Argument — Telegram, self-hosting и автоматизация</title>
-<defs>
-  <radialGradient id="glow"><stop stop-color="#b63143" stop-opacity=".32"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
-  <radialGradient id="orb" cx=".28" cy=".22" r=".8"><stop stop-color="#ed6b77"/><stop offset=".38" stop-color="#8f2439"/><stop offset=".77" stop-color="#291724"/><stop offset="1" stop-color="#10131b"/></radialGradient>
-  <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#efb0b2"/><stop offset=".45" stop-color="#a84152"/><stop offset="1" stop-color="#251d2b"/></linearGradient>
-  <clipPath id="sphere"><circle cx="955" cy="188" r="126"/></clipPath>
-</defs>
-<rect width="1200" height="380" fill="#0d1117"/>
-<ellipse cx="940" cy="188" rx="284" ry="212" fill="url(#glow)"/>
-<path d="M0 1H1200M0 379H1200" stroke="#30303b"/>
-<text x="24" y="48" fill="#d9848f" font-family="monospace" font-size="16" letter-spacing="3">EVI1ARGUMENT</text>
-<text x="23" y="151" fill="#f2ece7" font-family="Georgia,serif" font-size="106" letter-spacing="-5">Evil</text>
-<text x="20" y="253" fill="#f2ece7" font-family="Georgia,serif" font-size="106" letter-spacing="-6">Argument<tspan fill="#da5366">.</tspan></text>
-<path d="M26 288H74" stroke="#df6375" stroke-width="3"/>
-<text x="92" y="295" fill="#b9bac6" font-family="Arial,sans-serif" font-size="21">Telegram · Self-hosting · Automation</text>
-<circle cx="955" cy="188" r="126" fill="url(#orb)" stroke="#a34b5b" stroke-opacity=".6"/>
-<g clip-path="url(#sphere)" fill="none" stroke="#f5a1aa" stroke-width=".8" opacity=".3">
-<ellipse cx="955" cy="188" rx="15" ry="126"/>
-<ellipse cx="955" cy="188" rx="24.3" ry="126"/>
-<ellipse cx="955" cy="188" rx="33.6" ry="126"/>
-<ellipse cx="955" cy="188" rx="42.900000000000006" ry="126"/>
-<ellipse cx="955" cy="188" rx="52.2" ry="126"/>
-<ellipse cx="955" cy="188" rx="61.5" ry="126"/>
-<ellipse cx="955" cy="188" rx="70.80000000000001" ry="126"/>
-<ellipse cx="955" cy="188" rx="80.10000000000001" ry="126"/>
-<ellipse cx="955" cy="188" rx="89.4" ry="126"/>
-<ellipse cx="955" cy="188" rx="98.7" ry="126"/>
-<ellipse cx="955" cy="188" rx="108" ry="126"/>
-<ellipse cx="955" cy="188" rx="117.30000000000001" ry="126"/>
-<ellipse cx="955" cy="188" rx="126.60000000000001" ry="126"/>
-<ellipse cx="955" cy="188" rx="126" ry="12"/>
-<ellipse cx="955" cy="188" rx="126" ry="21.5"/>
-<ellipse cx="955" cy="188" rx="126" ry="31"/>
-<ellipse cx="955" cy="188" rx="126" ry="40.5"/>
-<ellipse cx="955" cy="188" rx="126" ry="50"/>
-<ellipse cx="955" cy="188" rx="126" ry="59.5"/>
-<ellipse cx="955" cy="188" rx="126" ry="69"/>
-<ellipse cx="955" cy="188" rx="126" ry="78.5"/>
-<ellipse cx="955" cy="188" rx="126" ry="88"/>
-<ellipse cx="955" cy="188" rx="126" ry="97.5"/>
-<ellipse cx="955" cy="188" rx="126" ry="107"/>
-<ellipse cx="955" cy="188" rx="126" ry="116.5"/>
-<ellipse cx="955" cy="188" rx="126" ry="126"/>
-</g>
-<ellipse cx="955" cy="188" rx="200" ry="43" transform="rotate(-31 955 188)" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
-<ellipse cx="955" cy="188" rx="169" ry="166" fill="none" stroke="#74404d" stroke-width=".8" stroke-dasharray="2 9"/>
-<circle cx="1097" cy="101" r="5" fill="#f6c7cb"/>
-<path d="M786 37V53M778 45H794M1132 306V322M1124 314H1140" stroke="#875461"/>
-<text x="24" y="349" fill="#787d8b" font-family="monospace" font-size="15">Боты, сервисы и инструменты для своих задач.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="258" viewBox="0 0 1200 258">
+<title>Evil Argument — Telegram, self-hosting, автоматизация</title>
+<rect width="1200" height="258" fill="#0d1117"/>
+<path d="M0 1H1200" stroke="#303440"/>
+<rect x="0" y="0" width="52" height="4" fill="#c36b78"/>
+<text x="0" y="47" fill="#b6bbc5" font-family="Arial,sans-serif" font-size="18" letter-spacing="1">evi1argument</text>
+<text x="-5" y="174" fill="#edece9" font-family="'Arial Narrow','Liberation Sans Narrow',Arial,sans-serif" font-size="122" font-weight="700" letter-spacing="-5" textLength="1050" lengthAdjust="spacingAndGlyphs">EVIL ARGUMENT</text>
+<path d="M0 204H1200" stroke="#303440"/>
+<text x="0" y="244" fill="#a8aeb9" font-family="Arial,sans-serif" font-size="23">Telegram / Self-hosting / Automation</text>
 </svg>
