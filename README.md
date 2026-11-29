@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="./assets/plex-v6/header-mobile.svg"><img src="./assets/plex-v6/header.svg" width="100%" alt="Evil Argument — Telegram, свои серверы и эфир"></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/evi1argument/evi1argument/be04643c88e31d46ee8d9e01f501836ede9ed62f/assets/plex-v6/header-mobile.svg"><img src="https://raw.githubusercontent.com/evi1argument/evi1argument/be04643c88e31d46ee8d9e01f501836ede9ed62f/assets/plex-v6/header.svg" width="100%" alt="Evil Argument — боты и автоматизация"></picture>
 
 ### Открытые проекты
 
