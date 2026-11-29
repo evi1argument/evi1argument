@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/evi1argument/evi1argument/9fda94465797fddb3ae4f95962ec3e3964a12635/assets/hero-mobile-v3.svg">
-  <img src="https://raw.githubusercontent.com/evi1argument/evi1argument/9fda94465797fddb3ae4f95962ec3e3964a12635/assets/hero-v3.svg" width="100%" alt="Evil Argument — Telegram, self-hosting и автоматизация">
-</picture>
+<img src="./assets/hero-print-v4.png" width="100%" alt="Evil Argument — Telegram, self-hosting, automation">
 
 Создаю ботов для Telegram, разворачиваю сервисы на своих серверах и делаю инструменты для повседневных задач.
 
